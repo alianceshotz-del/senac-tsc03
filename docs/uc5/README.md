@@ -4,6 +4,7 @@ Esta seção reúne os materiais e relatórios relacionados à implantação e a
 
 ## Relatórios
 
+- [Relatório de atividades — Segurança Cibernética (01/12/2026)](relatorio-atividades-seguranca-2026-12-01.md)
 - [Relatório técnico — Hardening de OpenSSH, Apache2 e MySQL Server (26/11/2026)](relatorio-hardening-openssh-apache2-mysql-2026-11-26.md)
 
 ## Conteúdos documentados
