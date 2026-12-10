@@ -8,6 +8,7 @@ Esta seção reúne os materiais e relatórios relacionados à implantação e a
 - [Relatório técnico — Hardening de OpenSSH, Apache2 e MySQL Server (26/11/2026)](relatorio-hardening-openssh-apache2-mysql-2026-11-26.md)
 
 - [Relatório técnico — Infraestrutura Web e Segurança (data não informada)](relatorio-infraestrutura-web-seguranca.md)
+- [Relatório técnico — Ubuntu Log Auditor, auditoria de logs e hardening (data não informada)](relatorio-ubuntu-log-auditor-hardening.md)
 
 ## Conteúdos documentados
 
@@ -18,5 +19,8 @@ Esta seção reúne os materiais e relatórios relacionados à implantação e a
 - Instalação, configuração e validação do MySQL Server.
 - Implantação da pilha LAMP e publicação de aplicações WordPress.
 - Proteção de aplicações WordPress com Wordfence e Fail2Ban.
+- Centralização e consulta de logs com Ubuntu Log Auditor.
+- Permissões de leitura de logs com ACLs e conta de serviço dedicada.
+- Hardening adicional de OpenSSH, UFW, Fail2Ban e parâmetros de rede do kernel.
 
 Os documentos registram o ambiente de laboratório e os resultados observados na data da atividade. Credenciais não devem ser reutilizadas fora do laboratório.
